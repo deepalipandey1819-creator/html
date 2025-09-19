@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>DEFENCE</h1>
+    <br>
+     <a href="intro.html">HTML<a></a>
+     <a href="lec1.html">lecture1</a>
+    <a href="lec2.html">lecture2</a>
+    <a href="lec3.html">lecture3</a>
+    <a href="lec4.html">lecture4</a>
+    <a href="lec5.html">lecture5</a>
+    <h1>This is my fourth lecture in HTML
+
+    </h1>
+   
+       <!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Form Explanation</title>
+</head>
+<body>
+
+    <h1>HTML Form</h1>
+
+    <p>
+        In HTML, a <strong>&lt;form&gt;</strong> is used to collect user input and send it to a server for processing.
+        Forms can include various types of input fields like text boxes, radio buttons, checkboxes, dropdowns, and more.
+    </p>
+
+    <h2>&lt;form&gt; Tag Overview</h2>
+
+    <p><strong>Attributes:</strong></p>
+    <ul>
+        <li><code>action</code>: Specifies where to send the form data (usually a URL or server file).</li>
+        <li><code>method</code>: Specifies how to send the data — either <code>get</code> (visible in URL) or <code>post</code> (hidden).</li>
+    </ul>
+
+    <h2>Full Form Example:</h2>
+
+    <form action="/submit" method="post">
+
+     
+        <label for="name"><strong>Name:</strong></label><br>
+        <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+
+       
+        <label for="email"><strong>Email:</strong></label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+
+       
+        <label for="password"><strong>Password:</strong></label><br>
+        <input type="password" id="password" name="password"><br><br>
+
+      
+        <p><strong>Gender:</strong></p>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label><br>
+
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br>
+
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">Other</label><br><br>
+
+        <p><strong>Hobbies:</strong></p>
+        <input type="checkbox" id="reading" name="hobby" value="reading">
+        <label for="reading">Reading</label><br>
+
+        <input type="checkbox" id="traveling" name="hobby" value="traveling">
+        <label for="traveling">Traveling</label><br>
+
+        <input type="checkbox" id="gaming" name="hobby" value="gaming">
+        <label for="gaming">Gaming</label><br><br>
+
+       
+        <label for="country"><strong>Country:</strong></label><br>
+        <select id="country" name="country">
+            <option value="">--Select--</option>
+            <option value="india">India</option>
+            <option value="pakistan">Pakistan</option>
+            <option value="usa">USA</option>
+        </select><br><br>
+
+        
+        <label for="message"><strong>Message:</strong></label><br>
+        <textarea id="message" name="message" rows="4" cols="30" placeholder="Write your message here..."></textarea><br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+   
+    
+    
+</body>
+</html>
